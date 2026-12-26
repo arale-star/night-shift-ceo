@@ -36,3 +36,7 @@ The skill plans, writes and guides. Live WhatsApp replies, bookings and ads also
 ## Credit
 
 Based on the 18-step outline in [a TikTok post by @usamaakrm](https://www.tiktok.com/@usamaakrm/photo/7702410914712177928). The wording, scoring, prompts and platform-rule checks were written for this skill.
+
+## License
+
+[MIT](LICENSE)
